@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=FF0000&height=200&section=header&text=SYSTEM%20OVERRIDE&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=IDENTITY:%20TSunOrganization&descAlignY=55&descAlign=50&strokeWidth=1" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=FF0000&height=200&section=header&text=SYSTEM%20OVERRIDE&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=IDENTITY:%20TSun-FreeFire&descAlignY=55&descAlign=50&strokeWidth=1" width="100%"/>
   
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=40&duration=6000&pause=1000&color=FF3131&background=0D1117&center=true&vCenter=true&multiline=true&repeat=true&width=835&height=100&lines=WELCOME+BACK+TO+THE+My+World..." alt="Wake up Neo"/></a>
   
@@ -8,13 +8,13 @@
     <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: repeating-linear-gradient(0deg, rgba(255,0,0,0.1) 0px, rgba(255,0,0,0.1) 1px, transparent 1px, transparent 2px); mix-blend-mode: overlay;"></div>
   </div>
   
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2000&pause=500&color=FF3131&background=0D1117&center=true&vCenter=true&multiline=true&repeat=true&width=835&height=230&lines=INITIALIZING+NEURAL+INTERFACE...;ACCESSING+MAINFRAME...;BYPASSING+SECURITY+PROTOCOLS...;IDENTITY+VERIFIED:+TSunOrganization;ACCESS+LEVEL:+UNLIMITED;SYSTEM+STATUS:+AWAKENED;MISSION:+CODE.+CREATE.+CONQUER.;WARNING:+REALITY+IS+JUST+A+SIMULATION;THE+PATH+OF+THE+ONE+HAS+BEEN+REVEALED..." alt="System Messages"/></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2000&pause=500&color=FF3131&background=0D1117&center=true&vCenter=true&multiline=true&repeat=true&width=835&height=230&lines=INITIALIZING+NEURAL+INTERFACE...;ACCESSING+MAINFRAME...;BYPASSING+SECURITY+PROTOCOLS...;IDENTITY+VERIFIED:+TSun-FreeFire;ACCESS+LEVEL:+UNLIMITED;SYSTEM+STATUS:+AWAKENED;MISSION:+CODE.+CREATE.+CONQUER.;WARNING:+REALITY+IS+JUST+A+SIMULATION;THE+PATH+OF+THE+ONE+HAS+BEEN+REVEALED..." alt="System Messages"/></a>
   
   <div align="center" style="display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin: 20px 0;">
-    <img src="https://img.shields.io/github/followers/TSunOrganization?style=for-the-badge&logo=github&logoColor=FF3131&labelColor=0D1117&color=000000&label=FOLLOWERS"/>
-    <img src="https://img.shields.io/github/stars/TSunOrganization?style=for-the-badge&logo=apache-spark&logoColor=FF0000&labelColor=0D1117&color=000000&label=CODE_POWER"/>
-    <img src="https://komarev.com/ghpvc/?username=TSunOrganization&style=for-the-badge&color=FF0000&label=WITNESSES"/>
-    <img src="https://img.shields.io/github/last-commit/TSunOrganization/TSunOrganization?style=for-the-badge&logo=github&logoColor=FF3131&labelColor=0D1117&color=000000&label=LAST_SYSTEM_UPDATE"/>
+    <img src="https://img.shields.io/github/followers/TSun-FreeFire?style=for-the-badge&logo=github&logoColor=FF3131&labelColor=0D1117&color=000000&label=FOLLOWERS"/>
+    <img src="https://img.shields.io/github/stars/TSun-FreeFire?style=for-the-badge&logo=apache-spark&logoColor=FF0000&labelColor=0D1117&color=000000&label=CODE_POWER"/>
+    <img src="https://komarev.com/ghpvc/?username=TSun-FreeFire&style=for-the-badge&color=FF0000&label=WITNESSES"/>
+    <img src="https://img.shields.io/github/last-commit/TSun-FreeFire/TSun-FreeFire?style=for-the-badge&logo=github&logoColor=FF3131&labelColor=0D1117&color=000000&label=LAST_SYSTEM_UPDATE"/>
   </div>
   
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" style="filter: hue-rotate(330deg) brightness(1.5) saturate(1.5);" width="100%">
@@ -59,7 +59,7 @@
   <div align="center" style="margin-top: 30px; margin-bottom: 20px; background: linear-gradient(to right, #0D1117, #151515, #0D1117); padding: 20px; border-radius: 10px; box-shadow: 0 0 10px 0 rgba(255,0,0,0.3);">
     <h2 style="color: #FF0000; text-shadow: 0 0 5px #FF0000; margin-bottom: 20px;">CLASSIFIED PROJECTS</h2>
     <a href="https://github.com/TSunOrganization/bombie_bot">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=TSunOrganization&repo=TSun-LookUp&theme=dark&hide_border=true&bg_color=0D1117&title_color=FF0000&icon_color=FF3131&text_color=FF3131"/>
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=TSun-FreeFire&repo=TSun-FreeFire-JWT-API&theme=dark&hide_border=true&bg_color=0D1117&title_color=FF0000&icon_color=FF3131&text_color=FF3131"/>
     </a>
   </div>
   
