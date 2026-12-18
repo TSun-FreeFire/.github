@@ -58,9 +58,13 @@
   
   <div align="center" style="margin-top: 30px; margin-bottom: 20px; background: linear-gradient(to right, #0D1117, #151515, #0D1117); padding: 20px; border-radius: 10px; box-shadow: 0 0 10px 0 rgba(255,0,0,0.3);">
     <h2 style="color: #FF0000; text-shadow: 0 0 5px #FF0000; margin-bottom: 20px;">CLASSIFIED PROJECTS</h2>
-    <a href="https://github.com/TSunOrganization/bombie_bot">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=TSun-FreeFire&repo=TSun-FreeFire-JWT-API&theme=dark&hide_border=true&bg_color=0D1117&title_color=FF0000&icon_color=FF3131&text_color=FF3131"/>
+    <a href="https://github.com/TSun-FreeFire/TSun-FF-JWT-API">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=TSun-FreeFire&repo=TSun-FF-JWT-API&theme=dark&hide_border=true&bg_color=0D1117&title_color=FF0000&icon_color=FF3131&text_color=FF3131"/>
     </a>
+    <p style="color: #FF3131; margin-top: 15px;">
+      <a href="https://github.com/TSun-FreeFire/TSun-FF-JWT-API" style="color: #FF3131;"><b>Free Fire JWT Token Fetcher &amp; Generator API (OB56)</b></a> — fetch a Free Fire JWT token from guest UID/password or access token via Garena MajorLogin.
+      <br/>Live demo: <a href="https://jwt.tsunstudio.me/" style="color: #FF3131;">jwt.tsunstudio.me</a> · Docs: <a href="https://github.com/TSun-FreeFire/TSun-FF-JWT-API/wiki" style="color: #FF3131;">Project Wiki</a>
+    </p>
   </div>
   
   <div align="center" style="margin-top: 30px; margin-bottom: 20px; background: linear-gradient(to right, #0D1117, #151515, #0D1117); padding: 20px; border-radius: 10px; box-shadow: 0 0 10px 0 rgba(255,0,0,0.3);">
